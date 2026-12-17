@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Robots by Attachment](guia/assets/banner-en.jpg)](https://inematds.github.io/robo-pela-peca/guia/en/)
+[![Robots by Attachment](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo-pela-peca/guia/en/)
 
 ## What it is
 
@@ -10,7 +10,7 @@ Robots by Attachment is a free kit for understanding what a robot can actually d
 
 ## 📖 User guide
 
-Full guide with a step-by-step walkthrough at **https://inematds.github.io/robo-pela-peca/guia/en/**
+Full guide with a step-by-step walkthrough at **https://linnoff88-dev.github.io/arckhe-robo-pela-peca/guia/en/**
 
 🎬 [Military robot dog swims with a jet in place of its tail](https://www.youtube.com/watch?v=-rxUbPHwrpg)
 
@@ -53,7 +53,7 @@ Video or news article:
 Requires Python 3.8 or later and uses only the standard library. Tested on Linux with Python 3.12 on 16/12/2026.
 
 ```bash
-git clone https://github.com/inematds/robo-pela-peca.git
+git clone https://github.com/linnoff88-dev/arckhe-robo-pela-peca.git
 cd robo-pela-peca
 python3 -m unittest discover -s tests -v        # 9 testes
 python3 kit/ficha.py kit/exemplos/vision60.json # relatório em português
@@ -99,4 +99,4 @@ The tests cover a valid example, attachment weight as a percentage of the robot�
 
 ---
 
-Free on [INEMA.CLUB](https://inema.club).
+Free on [ARCKHÉ AI](https://arckhe).

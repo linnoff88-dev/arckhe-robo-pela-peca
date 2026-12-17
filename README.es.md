@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![El robot según la pieza](guia/assets/banner-es.jpg)](https://inematds.github.io/robo-pela-peca/guia/es/)
+[![El robot según la pieza](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo-pela-peca/guia/es/)
 
 ## Qué es
 
@@ -10,7 +10,7 @@ El robot según la pieza es un kit gratis para entender qué hace realmente un r
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación y paso a paso) en **https://inematds.github.io/robo-pela-peca/guia/es/**
+Guía completa (página de presentación y paso a paso) en **https://linnoff88-dev.github.io/arckhe-robo-pela-peca/guia/es/**
 
 🎬 [Un perro robot militar nada con un propulsor a chorro en lugar de cola](https://www.youtube.com/watch?v=-rxUbPHwrpg)
 
@@ -53,7 +53,7 @@ El video o la noticia:
 Se necesita Python 3.8 o posterior. El programa usa solo la biblioteca estándar. Se probó en Linux con Python 3.12 el 16/12/2026.
 
 ```bash
-git clone https://github.com/inematds/robo-pela-peca.git
+git clone https://github.com/linnoff88-dev/arckhe-robo-pela-peca.git
 cd robo-pela-peca
 python3 -m unittest discover -s tests -v        # 9 testes
 python3 kit/ficha.py kit/exemplos/vision60.json # relatório em português
@@ -99,4 +99,4 @@ Un ejemplo válido, el peso de la pieza como % del peso del robot, el aviso «no
 
 ---
 
-Gratis en [INEMA.CLUB](https://inema.club).
+Gratis en [ARCKHÉ AI](https://arckhe).

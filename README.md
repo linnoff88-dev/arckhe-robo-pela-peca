@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Robô pela peça](guia/assets/banner.jpg)](https://inematds.github.io/robo-pela-peca/guia/)
+[![Robô pela peça](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo-pela-peca/guia/)
 
 ## O que é
 
@@ -10,7 +10,7 @@ Robô pela peça é um kit grátis para entender o que um robô faz de verdade o
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/robo-pela-peca/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-robo-pela-peca/guia/**
 
 🎬 Vídeo: [Cão robô militar nada com um jato no lugar do rabo](https://www.youtube.com/watch?v=-rxUbPHwrpg)
 
@@ -53,7 +53,7 @@ O vídeo ou a notícia:
 Pré-requisito: Python 3.8 ou mais novo (só biblioteca padrão). Testado em Linux com Python 3.12, em 16/12/2026.
 
 ```bash
-git clone https://github.com/inematds/robo-pela-peca.git
+git clone https://github.com/linnoff88-dev/arckhe-robo-pela-peca.git
 cd robo-pela-peca
 python3 -m unittest discover -s tests -v        # 9 testes
 python3 kit/ficha.py kit/exemplos/vision60.json # relatório em português
@@ -100,4 +100,4 @@ prova e sem fonte, campos obrigatórios, valores errados, modo estrito e ficha i
 
 ---
 
-Grátis no [INEMA.CLUB](https://inema.club).
+Grátis no [ARCKHÉ AI](https://arckhe).
